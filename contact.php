@@ -2,9 +2,9 @@
 require_once 'db.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $name    = trim($_POST['name'] ?? '');
-    $phone   = trim($_POST['phone'] ?? '');
-    $plan    = trim($_POST['plan'] ?? 'General');
+    $name = trim($_POST['name'] ?? '');
+    $phone = trim($_POST['phone'] ?? '');
+    $plan = trim($_POST['plan'] ?? 'General');
     $message = trim($_POST['message'] ?? '');
 
     if ($name === '' || $phone === '') {
